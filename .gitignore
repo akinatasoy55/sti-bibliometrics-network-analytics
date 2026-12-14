@@ -1,0 +1,7 @@
+*.csv
+*.xlsx
+*.rds
+*.RData
+__pycache__/
+.Rhistory
+.DS_Store
